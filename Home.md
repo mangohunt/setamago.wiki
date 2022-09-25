@@ -1,3 +1,3 @@
 # setamago
 * the loadstring
-> b
+> loadstring(game:HttpGet('https://raw.githubusercontent.com/mangohunt/setamago/main/source'))()
