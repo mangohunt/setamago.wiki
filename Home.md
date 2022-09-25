@@ -1,3 +1,2 @@
-setamago
 # setamago
 > b
