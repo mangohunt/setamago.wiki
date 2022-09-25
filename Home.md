@@ -1,2 +1,3 @@
 # setamago
+* the loadstring
 > b
