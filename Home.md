@@ -1,3 +1,2 @@
-Welcome to the setamago wiki!
+home
 > b
-e
